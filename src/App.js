@@ -1,23 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import logo from "./swagofinallogo.png"; 
+import { ReactTyped } from "react-typed";
 
 function App() {
+  const whatsappGroupLink = "https://chat.whatsapp.com/Badh6LlUB1T533rYvBU9bW?mode=ems_copy_t";
+
+  const handleJoinClick = () => {
+    window.location.href = whatsappGroupLink;
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container">
+      <img src={logo} alt="Swago Logo" className="logo" />
+      
+      <h1 className="title">Welcome to Swago</h1>
+      
+      <p>A joyful space where kids learn and grow through play. 🌈</p>
+      
+
+      <button className="whatsapp-btn whatsapp-btn:hover" onClick={handleJoinClick}>
+        Join Our Swago WhatsApp Community 💬
+      </button>
     </div>
   );
 }
