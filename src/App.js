@@ -1,7 +1,6 @@
 import React from "react";
 import "./App.css";
 import logo from "./swagofinallogo.png"; 
-import { ReactTyped } from "react-typed";
 
 function App() {
   const whatsappGroupLink = "https://chat.whatsapp.com/Badh6LlUB1T533rYvBU9bW?mode=ems_copy_t";
