@@ -1,9 +1,11 @@
+/* Reset & base styles */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: #ffffff; /* white background */
 }
 
+/* Container */
 .container {
   display: flex;
   flex-direction: column;
@@ -14,33 +16,68 @@ body {
   padding: 20px;
 }
 
+/* Logo */
+.logo {
+  width: 200px;       /* Desktop default */
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto 20px auto;
+}
+
+/* Responsive Logo */
+@media (max-width: 768px) {  /* Tablet */
+  .logo {
+    width: 150px;
+  }
+}
+
+@media (max-width: 480px) {  /* Mobile */
+  .logo {
+    width: 120px;
+  }
+}
+
+/* Heading */
 h1 {
-  font-size: 2.5rem;
-  color: #333333; /* dark gray for readability */
+  font-size: 2.5rem;  /* Desktop */
+  color: #333333;     /* Dark gray for readability */
   margin-bottom: 15px;
 }
 
+/* Responsive Heading */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Paragraph */
 p {
   font-size: 1.2rem;
   color: #555555;
   margin-bottom: 30px;
 }
 
-.whatsapp-btn {
-  background-color: #ff6b6b; /* change this to Swago logo color */
-  color: #ffffff; /* text color */
-  padding: 12px 30px;
-  border-radius: 30px;
-  font-size: 1.1rem;
-  font-weight: bold;
-  text-decoration: none;
-  transition: background 0.3s ease;
+/* Responsive Paragraph */
+@media (max-width: 768px) {
+  p {
+    font-size: 1.1rem;
+  }
 }
 
-.whatsapp-btn:hover {
-  background-color: #e85c5c; /* darker hover shade */
+@media (max-width: 480px) {
+  p {
+    font-size: 1rem;
+  }
 }
 
+/* WhatsApp Button */
 .whatsapp-btn {
   background-color: #25D366; /* WhatsApp green */
   color: #ffffff;
@@ -51,10 +88,26 @@ p {
   text-decoration: none;
   border: none;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
+/* Button Hover */
 .whatsapp-btn:hover {
   background-color: #1ebe5d; /* lighter green on hover */
+  transform: scale(1.05);
 }
 
+/* Responsive Button */
+@media (max-width: 768px) {
+  .whatsapp-btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .whatsapp-btn {
+    padding: 10px 24px;
+    font-size: 0.95rem;
+  }
+}
